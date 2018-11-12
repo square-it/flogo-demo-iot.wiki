@@ -26,7 +26,7 @@ mapping wlan0
   map default: missing-cable
   map verbose: false
   map debug: false
-  map flogo-demo square-it-guest missing-cable
+  map flogo-demo company-network missing-cable
 
 iface flogo-demo inet static
   test wireless essid flogo-demo
@@ -35,7 +35,7 @@ iface flogo-demo inet static
   netmask 255.255.255.0
   gateway 192.168.18.250
 
-iface square-it-guest inet dhcp
+iface company-network inet dhcp
   test wireless essid company-network
 ```
 
