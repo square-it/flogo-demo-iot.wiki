@@ -160,3 +160,18 @@ case $1 in
     *) usage ;;
 esac
 ```
+
+## Commands to run
+
+```shell
+sudo chmod +x /etc/init.d/wpa.sh
+sudo update-rc.d wpa.sh defaults
+
+# Start wpa_supplicant at boot
+sudo ln -s /etc/init.d/wpa.sh /etc/rc2.d/S19wpa
+sudo ln -s /etc/init.d/wpa.sh /etc/rc3.d/S19wpa
+
+# Kill wpa_supplicant at shutdown
+sudo ln -s /etc/init.d/wpa.sh /etc/rc5.d/K21wpa
+sudo ln -s /etc/init.d/wpa.sh /etc/rc6.d/K21wpa
+```
